@@ -2,7 +2,7 @@
 ## Заголовок 2
 ### Подзаголовок
 
-https://img.magnific.com/premium-vector/browser-icon_1134231-24589.jpg
+<img width="740" height="740" alt="image" src="https://github.com/user-attachments/assets/79ae9986-5521-42f2-ba07-77e2db21fe24" />
 
 | Привет | всем | привет |
 | -- | -- | -- |
